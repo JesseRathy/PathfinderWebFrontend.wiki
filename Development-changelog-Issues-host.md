@@ -45,3 +45,25 @@ npm ERR!     C:\Users\Shad\AppData\Roaming\npm-cache\_logs\2021-02-16T00_43_42_3
 
 Potential Solution found here:
 https://stackoverflow.com/questions/59611597/error-cannot-find-module-webpack-cli-bin-config-yargs
+
+This helped, but changed the error to:
+
+[webpack-cli] Invalid configuration object. Webpack has been initialized using a configuration object that does not match the API schema.
+ - configuration.module.rules[1] should be one of these:
+   ["..." | object { compiler?, dependency?, descriptionData?, enforce?, exclude?, generator?, include?, issuer?, issuerLayer?, layer?, loader?, mimetype?, oneOf?, options?, parser?, realResource?, resolve?, resource?, resourceFragment?, resourceQuery?, rules?, sideEffects?, test?, type?, use? }, ...]
+   -> A rule.
+   Details:
+    * configuration.module.rules[1].loader should be a non-empty string.
+      -> A loader request.
+npm ERR! code ELIFECYCLE
+npm ERR! errno 2
+npm ERR! PathfinderWebFrontend@1.0.0 watch: `webpack serve --inline --hot`
+npm ERR! Exit status 2
+npm ERR!
+
+Solution: Try and install webpack/webpack related things globally.
+npm ERR! Failed at the PathfinderWebFrontend@1.0.0 watch script.
+npm ERR! This is probably not a problem with npm. There is likely additional logging output above.
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\Shad\AppData\Roaming\npm-cache\_logs\2021-02-16T01_03_25_969Z-debug.log
