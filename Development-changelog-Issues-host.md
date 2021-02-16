@@ -42,3 +42,6 @@ npm ERR! A complete log of this run can be found in:
 npm ERR!     C:\Users\Shad\AppData\Roaming\npm-cache\_logs\2021-02-16T00_43_42_301Z-debug.log
 
 **Solutions:**
+
+Potential Solution found here:
+https://stackoverflow.com/questions/59611597/error-cannot-find-module-webpack-cli-bin-config-yargs
